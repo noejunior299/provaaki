@@ -27,6 +27,7 @@ GOOGLE_CLIENT_ID=your_google_client_id_here
 GOOGLE_CLIENT_SECRET=your_google_client_secret_here
 NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=your_nextauth_secret_here
+WEBHOOK_URL=your_feedback_webhook_url_here
 ```
 
 ---
@@ -36,7 +37,7 @@ NEXTAUTH_SECRET=your_nextauth_secret_here
 1. Clone o repositório:
 
 ```bash
-   git clone https://github.com/noejunior792/provaaki.git
+   git clone https://github.com/noejunior299/provaaki.git
    cd provaaki
 ```
 
@@ -96,14 +97,14 @@ Contribuições são sempre bem-vindas! Aqui está como você pode colaborar com
 ## Autores ✍️
 
 **Criador**:  
-[Noé Júnior](https://github.com/noejunior792)
+[Noé Júnior](https://github.com/noejunior299)
 
 ## Contribuidores 🌟
 
 Agradecimentos especiais a todos os contribuidores deste projeto:
 
-<a href="https://github.com/noejunior792/provaaki/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=noejunior792/provaaki" />
+<a href="https://github.com/noejunior299/provaaki/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=noejunior299/provaaki" />
 </a>
 
 ---
